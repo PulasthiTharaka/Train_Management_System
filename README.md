@@ -18,6 +18,14 @@ An Android app for booking train tickets. Travellers register with their NIC, si
 - View a booking, and change it until five days before the reservation date
 - Edit your profile or deactivate your account
 
+## Screenshots
+
+Shown with sample data.
+
+| Sign in | Your bookings | New booking | View or change a booking |
+|---|---|---|---|
+| <img src="docs/images/sign-in.png" width="200" alt="Go Rail sign-in screen with NIC and password"> | <img src="docs/images/dashboard.png" width="200" alt="List of booked trains with dates and ticket counts"> | <img src="docs/images/make-booking.png" width="200" alt="Booking form with date, train and number of tickets"> | <img src="docs/images/view-booking.png" width="200" alt="Details of one booking with an update button"> |
+
 ## Tech stack
 
 | Area | Technology |
